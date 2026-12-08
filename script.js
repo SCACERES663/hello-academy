@@ -287,23 +287,18 @@ document.addEventListener('DOMContentLoaded', () => {
     reveals.forEach(el => el.classList.add('is-visible'));
   }
 
-  // 3. Mini-juego interactivo: "What sound does the animal make?"
-  document.querySelectorAll('.animal-tile').forEach(tile => {
-    tile.addEventListener('click', () => {
-      const animal = tile.getAttribute('data-animal');
-      const sound = tile.getAttribute('data-sound');
-      const label = tile.querySelector('.animal-sound');
-      if (label) label.textContent = `"${sound}"`;
-      tile.classList.add('active-sound');
-      setTimeout(() => tile.classList.remove('active-sound'), 900);
-
-      if ('speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(`The ${animal} says ${sound}`);
-        utter.lang = 'en-US';
-        utter.rate = 0.92;
-        window.speechSynthesis.speak(utter);
-      }
+  // 3. Filtros de la Tienda de Libros y Materiales
+  const storeBtns = document.querySelectorAll('.store-filter-btn');
+  const bookCards = document.querySelectorAll('.book-card');
+  storeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      storeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.getAttribute('data-store-filter');
+      bookCards.forEach(card => {
+        const match = cat === 'all' || card.getAttribute('data-book-cat') === cat;
+        card.style.display = match ? 'flex' : 'none';
+      });
     });
   });
 

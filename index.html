@@ -31,7 +31,7 @@
           <li><a href="#programas" class="nav-link">Clases</a></li>
           <li><a href="#momentos" class="nav-link">Nuestro Aula</a></li>
           <li><a href="#pedagogia" class="nav-link">Pedagogía</a></li>
-          <li><a href="#recursos" class="nav-link">Recursos &amp; Tienda</a></li>
+          <li><a href="#tienda-libros" class="nav-link">Tienda de Libros</a></li>
           <li><a href="#blog" class="nav-link">Blog</a></li>
           <li><a href="#contacto" class="nav-link">Ubicación y WhatsApp</a></li>
         </ul>
@@ -87,9 +87,9 @@
         </p>
 
         <div class="hero-pills">
-          <span class="pill">🧒👱 Niños | Adolescentes | Adultos</span>
-          <span class="pill">🌱 Pedagogía innovadora</span>
-          <span class="pill">📍 La Falda, Córdoba</span>
+          <span class="pill pill-sky">🧒👱 Niños | Adolescentes | Adultos</span>
+          <span class="pill pill-green">🌱 Pedagogía innovadora</span>
+          <span class="pill pill-coral">📍 La Falda, Córdoba</span>
         </div>
 
         <div class="hero-cta-group">
@@ -104,8 +104,8 @@
           >
             📍 Ver en Google Maps
           </a>
-          <a href="#juego" class="btn btn-outline">
-            🐾 Probá un juego
+          <a href="#tienda-libros" class="btn btn-purple">
+            📚 Tienda de Libros
           </a>
         </div>
       </div>
@@ -226,49 +226,9 @@
   </section>
 
   <!-- ======================================================================
-       MINI-JUEGO INTERACTIVO ("What sound does the animal make?")
-       ====================================================================== -->
-  <section id="juego" class="section section-warm">
-    <div class="container">
-      <div class="sound-game-box reveal">
-        <div class="section-header" style="margin-bottom: 14px;">
-          <span class="section-eyebrow">🐾 Inspirado en nuestro eBook gratuito</span>
-          <h2 class="section-title">What sound does the animal make?</h2>
-          <p class="section-desc">
-            Así aprendemos vocabulario con los más chicos: tocá cada animal para escuchar cómo suena en inglés 🔊
-          </p>
-        </div>
-
-        <div class="sound-grid">
-          <button type="button" class="animal-tile" data-animal="cow" data-sound="Moo!">
-            <span class="animal-emoji">🐄</span>
-            <div class="animal-word">Cow</div>
-            <div class="animal-sound">Tocá para escuchar</div>
-          </button>
-          <button type="button" class="animal-tile" data-animal="frog" data-sound="Ribbit!">
-            <span class="animal-emoji">🐸</span>
-            <div class="animal-word">Frog</div>
-            <div class="animal-sound">Tocá para escuchar</div>
-          </button>
-          <button type="button" class="animal-tile" data-animal="owl" data-sound="Hoo!">
-            <span class="animal-emoji">🦉</span>
-            <div class="animal-word">Owl</div>
-            <div class="animal-sound">Tocá para escuchar</div>
-          </button>
-          <button type="button" class="animal-tile" data-animal="bee" data-sound="Buzz!">
-            <span class="animal-emoji">🐝</span>
-            <div class="animal-word">Bee</div>
-            <div class="animal-sound">Tocá para escuchar</div>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
        GALERÍA POLAROID REAL ("Momentos en Hello Academy")
        ====================================================================== -->
-  <section id="momentos" class="section">
+  <section id="momentos" class="section section-warm">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-eyebrow">📸 Fotos reales de nuestras clases</span>
@@ -310,7 +270,7 @@
   <!-- ======================================================================
        PEDAGOGÍA INNOVADORA
        ====================================================================== -->
-  <section id="pedagogia" class="section section-warm">
+  <section id="pedagogia" class="section">
     <div class="container">
       <div class="section-header reveal">
         <span class="section-eyebrow">🌱 Pedagogía Innovadora</span>
@@ -350,105 +310,174 @@
   </section>
 
   <!-- ======================================================================
-       LINKTREE: RECURSOS GRATIS, TIENDA Y REDES (linktr.ee/myhelloacademy)
+       TIENDA DE LIBROS Y MATERIALES (linktr.ee/myhelloacademy + Tiendup + Blog)
        ====================================================================== -->
-  <section id="recursos" class="section">
+  <section id="tienda-libros" class="section section-sky">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-eyebrow">🔗 Todo lo de @myhelloacademy</span>
-        <h2 class="section-title">Recursos Gratuitos, Tienda y Redes</h2>
+        <span class="section-eyebrow">📚 Librería &amp; Tienda Oficial</span>
+        <h2 class="section-title">Tienda de Libros, eBooks y Materiales</h2>
         <p class="section-desc">
-          Materiales pensados y dibujados por <strong>Luciana Minero (Seño Hello)</strong> para seguir jugando y practicando inglés en casa o en el cole.
+          Todos los libros, eBooks, flashcards y guías creadas por <strong>Luciana Minero (Seño Hello)</strong> para aprender inglés jugando en casa o en el aula.
         </p>
       </div>
 
+      <div class="store-controls" role="tablist" aria-label="Filtrar tienda de libros">
+        <button type="button" class="filter-btn store-filter-btn active" data-store-filter="all">Todos</button>
+        <button type="button" class="filter-btn store-filter-btn" data-store-filter="libros">📖 Libros &amp; eBooks</button>
+        <button type="button" class="filter-btn store-filter-btn" data-store-filter="flashcards">🧩 Flashcards &amp; Proyectos</button>
+        <button type="button" class="filter-btn store-filter-btn" data-store-filter="guias">📅 Guías &amp; Calendarios</button>
+      </div>
+
       <div class="grid-3">
-        <!-- Descarga Gratis 1 -->
-        <article class="card reveal">
-          <span class="resource-badge badge-free">🎁 DESCARGA GRATIS</span>
-          <h3 class="card-title">📅 October Calendar</h3>
-          <p class="card-text">
-            Calendario de actividades gratis para niños de 4 a 9 años. Cada día trae una idea simple en inglés y español con vocabulario clave para hacer en familia.
-          </p>
-          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-            Descargar en Linktree ↗
-          </a>
+        <!-- Libro / eBook 1 -->
+        <article class="book-card reveal" data-book-cat="libros">
+          <div class="book-cover">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHedwqv_mRfpEmj8HY9-WaNolB2Hk7MGY170hdT4Xk-z_M6s4BtzAlfslDFfu3LZh8S2EOHEMS3pHMalHumdWkSDYlx-29PeIOLIWbrQMfNfjbAm-t0BP1mmJGL-MDZOoUerreFV-W8OJd20QWZP6lmLyPz81RuZnCnwg-e4GTRPLzytGfPNf2YhNuiP0/s640/1.png" alt="eBook What sound does the animal make?" loading="lazy">
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-free">📖 EBOOK GRATIS</span>
+            <h3 class="card-title">What Sound Does the Animal Make?</h3>
+            <p class="card-text">
+              Libro ilustrado y presentación interactiva para que los más chicos descubran los sonidos de los animales en inglés y amplíen su vocabulario jugando.
+            </p>
+            <div class="book-actions">
+              <a
+                href="https://www.canva.com/design/DAGS6uNP52A/cgdfVIUhDCOeHGguDJlhjQ/view?utm_content=DAGS6uNP52A&utm_campaign=designshare&utm_medium=link&utm_source=editor"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sky btn-sm"
+              >
+                Leer / Abrir ↗
+              </a>
+              <a
+                href="https://helloenglishs.blogspot.com/2024/10/descarga-gratis-ebook-what-sound-does.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Descargar eBook ↗
+              </a>
+            </div>
+          </div>
         </article>
 
-        <!-- Descarga Gratis 2 -->
-        <article class="card reveal">
-          <span class="resource-badge badge-free">🎁 PDF GRATIS</span>
-          <h3 class="card-title">🌱 Mini proyecto: Jardín de palabras</h3>
-          <p class="card-text">
-            Un proyecto creativo en PDF para que los chicos armen su propio "jardín" de palabras en inglés mientras dibujan, recortan y juegan.
-          </p>
-          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-            Descargar PDF en Linktree ↗
-          </a>
+        <!-- Libro / Material 2 -->
+        <article class="book-card reveal" data-book-cat="libros">
+          <div class="book-cover">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhk4jviwjGQ00n8A3SVDdkeghWYKsCKXB1ssQaolwhS6ZZ0Srar19UXair6hhmCCt-76_DD2b9Ws02cIS2j8-5zKFFqjUlUnzKmK7iuc_yKs8J-oE5c0_t2gQ75C740lvVrIMiyzQK7qclPNEYSvDxzwQfd4-OierZubCVLRXDI4FzmJ1ca0spYWgphPhY/s640/1000199302.jpg" alt="¡Crea tu propio jardín de palabras en inglés!" loading="lazy">
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-shop">📚 LIBRO / CUADERNO</span>
+            <h3 class="card-title">¡Crea tu propio jardín de palabras en inglés!</h3>
+            <p class="card-text">
+              Libro/material didáctico completo de Hello Academy para construir vocabulario temprano de manera creativa, visual y lúdica.
+            </p>
+            <div class="price-tag">ARS $5.000</div>
+            <div class="book-actions">
+              <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Comprar en Linktree ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-whatsapp btn-sm"
+                data-wa-msg="¡Hola Seño Hello! 📚 Quería consultar por el libro '¡Crea tu propio jardín de palabras en inglés!' ($5.000)."
+              >
+                💬 Consultar
+              </button>
+            </div>
+          </div>
         </article>
 
-        <!-- Recurso Interactivo Canva -->
-        <article class="card reveal">
-          <span class="resource-badge badge-interactive">🐾 CANVA + EBOOK GRATIS</span>
-          <h3 class="card-title">What sound does the animal make?</h3>
-          <p class="card-text">
-            Presentación visual y eBook colorido para descubrir los sonidos de los animales en inglés jugando y repitiendo en voz alta.
-          </p>
-          <a
-            href="https://www.canva.com/design/DAGS6uNP52A/cgdfVIUhDCOeHGguDJlhjQ/view?utm_content=DAGS6uNP52A&utm_campaign=designshare&utm_medium=link&utm_source=editor"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-sky btn-sm"
-          >
-            Abrir en Canva ↗
-          </a>
+        <!-- Flashcards 3 -->
+        <article class="book-card reveal" data-book-cat="flashcards">
+          <div class="book-cover">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5iRjIpbYFltZ8Pyt2yuVbHh3_Ai4rBWd5gjRAp85WYcuwP68bKZBFZqj9lL1Ugn9yLDuaQF7ABq7knstlPPxVke14r40Vacsd8Q_lh8GHh-9SQHuc04BU61v5y-l9qVJlQevFKJc5fv7IXFr12071kSsFisl6A4WacW7sg12FUtvagmcEVEtrXIYqTEU/s640/WhatsApp%20Image%202024-11-05%20at%2018.30.07.jpeg" alt="The Very Caterpillar Flashcards" loading="lazy">
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-purple">🧩 FLASHCARDS</span>
+            <h3 class="card-title">The Very Caterpillar Flashcards</h3>
+            <p class="card-text">
+              Set de tarjetas ilustradas de Hello Academy ideales para contar historias, practicar vocabulario, secuenciación y juegos en clase o en casa.
+            </p>
+            <div class="price-tag">ARS $5.000</div>
+            <div class="book-actions">
+              <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-purple btn-sm">
+                Comprar en Linktree ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn-whatsapp btn-sm"
+                data-wa-msg="¡Hola Seño Hello! 🐛 Quería consultar por las 'The Very Caterpillar Flashcards' ($5.000)."
+              >
+                💬 Consultar
+              </button>
+            </div>
+          </div>
         </article>
 
-        <!-- Producto Tienda 1 -->
-        <article class="card reveal">
-          <span class="resource-badge badge-shop">🛍️ TIENDA LINKTREE</span>
-          <h3 class="card-title">🌻 ¡Crea tu propio jardín de palabras en inglés!</h3>
-          <p class="card-text">
-            Material didáctico completo para acompañar el vocabulario temprano de manera visual, creativa y lúdica.
-          </p>
-          <div class="price-tag">ARS $5.000</div>
-          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-            Ver en Linktree ↗
-          </a>
+        <!-- Mini Proyecto PDF 4 -->
+        <article class="book-card reveal" data-book-cat="flashcards">
+          <div class="book-cover">
+            <span class="book-cover-icon">🌱</span>
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-free">🎁 PDF GRATIS</span>
+            <h3 class="card-title">Mini Proyecto: Jardín de Palabras</h3>
+            <p class="card-text">
+              Cuadernillo creativo en PDF para imprimir y jugar: los chicos dibujan su propio jardín mientras incorporan sus primeras palabras en inglés.
+            </p>
+            <div class="book-actions">
+              <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Descargar PDF ↗
+              </a>
+            </div>
+          </div>
         </article>
 
-        <!-- Producto Tienda 2 -->
-        <article class="card reveal">
-          <span class="resource-badge badge-shop">🛍️ TIENDA LINKTREE</span>
-          <h3 class="card-title">🐛 The Very Caterpillar Flashcards</h3>
-          <p class="card-text">
-            Set de flashcards ilustradas de Hello Academy para trabajar vocabulario, cuentos, secuenciación y juegos en clase o en casa.
-          </p>
-          <div class="price-tag">ARS $5.000</div>
-          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-            Ver en Linktree ↗
-          </a>
+        <!-- Calendario 5 -->
+        <article class="book-card reveal" data-book-cat="guias">
+          <div class="book-cover">
+            <span class="book-cover-icon">📅</span>
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-free">🎁 CALENDARIO GRATIS</span>
+            <h3 class="card-title">October Calendar (4 a 9 años)</h3>
+            <p class="card-text">
+              Calendario de actividades bilingüe: cada día trae una propuesta simple en inglés y español con vocabulario clave para explorar en familia.
+            </p>
+            <div class="book-actions">
+              <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Descargar en Linktree ↗
+              </a>
+            </div>
+          </div>
         </article>
 
-        <!-- Tiendup + Guía de Tiempos Verbales -->
-        <article class="card reveal">
-          <span class="resource-badge badge-interactive">🌐 TIENDA ONLINE &amp; GUÍAS</span>
-          <h3 class="card-title">🛒 Tiendup Hello Academy</h3>
-          <p class="card-text">
-            Visitá nuestra tienda online en Tiendup y mirá también la guía visual gratuita <em>"Domina el Tiempo: Guía fácil de los tiempos verbales"</em>.
-          </p>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a href="https://hello-academy.tiendup.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-              Ir a Tiendup ↗
-            </a>
-            <a
-              href="https://www.canva.com/design/DAGVsmRfvcA/U8sv__Vww4vP-2kwuKSWnw/view?utm_content=DAGVsmRfvcA&utm_campaign=designshare&utm_medium=link&utm_source=editor"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline btn-sm"
-            >
-              Guía Verbales ↗
-            </a>
+        <!-- Guía Tiempos Verbales + Tiendup 6 -->
+        <article class="book-card reveal" data-book-cat="guias">
+          <div class="book-cover">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi43LvfOy9p2VoDibI98db1dIRGbLYEtPNoOPtSdju6S0YEAkUs5lSRuMGF0lB3RQGX0hSULRDP7nAgxb-_Fu9_DDi8G7z2ba67YOlqGkRicBuECXPpcCVq0JEbiOaRRQ8E5EEJ7TyLaLIU5WuXoQjv9RBHf8ezS9NOmEsSt79pLxHqU2yA-vQDEp5HoJ8/s640/Screenshot%202024-11-06%20at%2014-37-05%20English%20Tenses%20Se%C3%B1o%20Hello.png" alt="Guía de los Tiempos Verbales" loading="lazy">
+          </div>
+          <div class="book-body">
+            <span class="resource-badge badge-coral">🛒 TIENDA TIENDUP &amp; GUÍA</span>
+            <h3 class="card-title">Guía de Tiempos Verbales + Catálogo Tiendup</h3>
+            <p class="card-text">
+              Accedé gratis a la guía visual <em>"Domina el Tiempo"</em> y explorá todo el catálogo de libros y cursos en nuestra tienda oficial de Tiendup.
+            </p>
+            <div class="book-actions">
+              <a href="https://hello-academy.tiendup.com/" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-sm">
+                Ir a Tiendup ↗
+              </a>
+              <a
+                href="https://www.canva.com/design/DAGVsmRfvcA/U8sv__Vww4vP-2kwuKSWnw/view?utm_content=DAGVsmRfvcA&utm_campaign=designshare&utm_medium=link&utm_source=editor"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Ver Guía ↗
+              </a>
+            </div>
           </div>
         </article>
       </div>
