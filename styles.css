@@ -1,16 +1,11 @@
 /* ==========================================================================
    HELLO ACADEMY - INGLÉS | La Falda, Córdoba
-   Paleta inspirada en el logo oficial:
-   - Amarillo Crema Cálido (#FFF7D6 / #FDECA6)
-   - Ámbar / Bombilla Dorada (#FBBF24 / #F59E0B)
-   - Naranja Cálido (#EA580C / #F97316)
-   - Negro Carbón (#18181B)
-   - Celeste Filamento (#0EA5E9)
-   - Verde Semilla (#15803D)
+   Estética artesanal, cálida y viva (colores del logo oficial)
    ========================================================================== */
 
 :root {
   --bg-cream: #fff9e6;
+  --bg-paper: #fffdf5;
   --bg-warm: #fdeca6;
   --bg-card: #ffffff;
   --yellow-primary: #fbbf24;
@@ -28,12 +23,12 @@
   --whatsapp-dark: #128c7e;
   --border-warm: #fde68a;
   --shadow-sm: 0 4px 14px rgba(24, 24, 27, 0.06);
-  --shadow-md: 0 10px 28px rgba(217, 119, 6, 0.14);
-  --shadow-lg: 0 18px 42px rgba(24, 24, 27, 0.12);
-  --radius-md: 16px;
-  --radius-lg: 24px;
+  --shadow-md: 0 12px 28px rgba(217, 119, 6, 0.14);
+  --shadow-sticker: 6px 6px 0 var(--ink-dark);
+  --radius-md: 18px;
+  --radius-lg: 26px;
   --radius-pill: 999px;
-  --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * {
@@ -49,6 +44,8 @@ html {
 body {
   font-family: 'Nunito', system-ui, -apple-system, sans-serif;
   background-color: var(--bg-cream);
+  background-image: radial-gradient(rgba(217, 119, 6, 0.08) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
   color: var(--ink-dark);
   line-height: 1.6;
   overflow-x: hidden;
@@ -57,6 +54,11 @@ body {
 h1, h2, h3, h4, .brand-name {
   font-family: 'Fredoka', 'Nunito', sans-serif;
   line-height: 1.2;
+}
+
+.handwritten {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
 }
 
 a {
@@ -76,17 +78,28 @@ img {
   padding: 0 20px;
 }
 
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* ==========================================================================
    HEADER / NAVBAR (Logo a un costado)
-   ========================================================================== */
+   ====================================================================== */
 .main-header {
   position: sticky;
   top: 0;
   z-index: 1000;
   background: rgba(255, 249, 230, 0.94);
   backdrop-filter: blur(12px);
-  border-bottom: 2px solid var(--border-warm);
-  box-shadow: 0 4px 20px rgba(217, 119, 6, 0.08);
+  border-bottom: 2.5px solid var(--ink-dark);
 }
 
 .navbar {
@@ -112,12 +125,12 @@ img {
   object-fit: cover;
   border: 2.5px solid var(--ink-dark);
   background: var(--bg-warm);
-  box-shadow: 0 3px 10px rgba(234, 88, 12, 0.25);
+  box-shadow: 3px 3px 0 var(--yellow-primary);
   transition: var(--transition);
 }
 
 .brand:hover .brand-logo {
-  transform: rotate(-5deg) scale(1.06);
+  transform: rotate(-8deg) scale(1.06);
 }
 
 .brand-text {
@@ -126,15 +139,14 @@ img {
 }
 
 .brand-name {
-  font-size: 1.35rem;
+  font-size: 1.38rem;
   font-weight: 700;
   color: var(--orange-brand);
-  letter-spacing: 0.2px;
 }
 
 .brand-sub {
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--ink-muted);
 }
 
@@ -142,12 +154,12 @@ img {
   display: flex;
   align-items: center;
   list-style: none;
-  gap: 20px;
+  gap: 18px;
 }
 
 .nav-link {
-  font-weight: 700;
-  font-size: 0.95rem;
+  font-weight: 800;
+  font-size: 0.94rem;
   color: var(--ink-dark);
   padding: 6px 4px;
   position: relative;
@@ -184,7 +196,7 @@ img {
   display: none;
   background: var(--yellow-primary);
   color: var(--ink-dark);
-  border: 2px solid var(--ink-dark);
+  border: 2.5px solid var(--ink-dark);
   border-radius: 12px;
   width: 44px;
   height: 44px;
@@ -194,8 +206,8 @@ img {
 }
 
 /* ==========================================================================
-   BUTTONS
-   ========================================================================== */
+   BUTTONS (Estilo sticker / táctil)
+   ====================================================================== */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -206,10 +218,21 @@ img {
   font-size: 0.98rem;
   padding: 12px 22px;
   border-radius: var(--radius-pill);
-  border: 2px solid transparent;
+  border: 2.5px solid var(--ink-dark);
   cursor: pointer;
   transition: var(--transition);
   text-align: center;
+  box-shadow: 3px 3px 0 var(--ink-dark);
+}
+
+.btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink-dark);
+}
+
+.btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink-dark);
 }
 
 .btn-sm {
@@ -220,97 +243,90 @@ img {
 .btn-whatsapp {
   background: var(--whatsapp);
   color: #ffffff;
-  border-color: var(--whatsapp-dark);
-  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.3);
 }
 
 .btn-whatsapp:hover {
-  background: var(--whatsapp-dark);
-  transform: translateY(-2px);
+  background: #20bd5a;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--yellow-primary), var(--orange-brand));
+  background: linear-gradient(135deg, var(--yellow-primary), #f97316);
   color: #ffffff;
-  border-color: var(--ink-dark);
-  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.25);
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(234, 88, 12, 0.35);
 }
 
 .btn-outline {
   background: #ffffff;
   color: var(--ink-dark);
-  border-color: var(--ink-dark);
 }
 
 .btn-outline:hover {
   background: var(--bg-warm);
-  transform: translateY(-2px);
 }
 
 .btn-sky {
   background: var(--sky-accent);
   color: #ffffff;
-  border-color: #0284c7;
-}
-
-.btn-sky:hover {
-  background: #0284c7;
-  transform: translateY(-2px);
 }
 
 /* ==========================================================================
-   HERO SECTION (Logo a un costado)
-   ========================================================================== */
+   HERO SECTION (Orgánico, con logo a un costado y fotos reales)
+   ====================================================================== */
 .hero-section {
-  background: radial-gradient(circle at 80% 35%, #fef08a 0%, #fdeca6 45%, #fff9e6 100%);
-  padding: 64px 0 72px;
-  border-bottom: 3px solid var(--border-warm);
+  background: radial-gradient(circle at 82% 38%, #fef08a 0%, #fdeca6 42%, #fff9e6 100%);
+  padding: 58px 0 74px;
+  border-bottom: 2.5px solid var(--ink-dark);
   position: relative;
   overflow: hidden;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
   gap: 44px;
 }
 
-.hero-badge {
+.hero-note {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   background: #ffffff;
-  border: 2px solid var(--yellow-primary);
-  color: var(--amber-deep);
+  border: 2px solid var(--ink-dark);
+  color: var(--ink-dark);
   font-weight: 800;
   font-size: 0.88rem;
   padding: 6px 16px;
   border-radius: var(--radius-pill);
   margin-bottom: 18px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: 3px 3px 0 var(--yellow-primary);
+  transform: rotate(-1deg);
 }
 
 .hero-title {
-  font-size: clamp(2.3rem, 4.6vw, 3.6rem);
+  font-size: clamp(2.35rem, 4.7vw, 3.65rem);
   color: var(--ink-dark);
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
-.hero-title span {
+.hero-highlight {
   color: var(--orange-brand);
+  position: relative;
+  display: inline-block;
+}
+
+.hero-highlight svg {
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 12px;
 }
 
 .hero-subtitle {
-  font-size: 1.15rem;
+  font-size: 1.14rem;
   color: var(--ink-muted);
-  margin-bottom: 24px;
-  max-width: 600px;
+  margin-bottom: 22px;
+  max-width: 590px;
 }
 
 .hero-pills {
@@ -325,12 +341,12 @@ img {
   align-items: center;
   gap: 6px;
   background: #ffffff;
-  border: 1.5px solid var(--border-warm);
-  padding: 8px 14px;
+  border: 2px solid var(--ink-dark);
+  padding: 7px 14px;
   border-radius: var(--radius-pill);
-  font-weight: 700;
-  font-size: 0.92rem;
-  box-shadow: var(--shadow-sm);
+  font-weight: 800;
+  font-size: 0.9rem;
+  box-shadow: 2px 2px 0 var(--yellow-primary);
 }
 
 .hero-cta-group {
@@ -340,63 +356,108 @@ img {
   align-items: center;
 }
 
-/* Side Logo Card */
+/* Side Logo + Polaroid Peek */
 .hero-logo-side {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
+  align-items: center;
+  padding: 16px 0;
 }
 
 .logo-showcase {
   background: var(--bg-warm);
   border: 3px solid var(--ink-dark);
   border-radius: 32px;
-  padding: 28px;
-  box-shadow: 12px 12px 0 var(--yellow-primary);
+  padding: 26px;
+  box-shadow: 10px 10px 0 var(--orange-brand);
   text-align: center;
-  max-width: 360px;
+  max-width: 340px;
   width: 100%;
+  position: relative;
+  z-index: 2;
+  transform: rotate(1.5deg);
   transition: var(--transition);
 }
 
 .logo-showcase:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 16px 16px 0 var(--orange-brand);
+  transform: rotate(0deg) scale(1.02);
 }
 
 .logo-showcase img {
-  width: 240px;
-  height: auto;
-  margin: 0 auto 14px;
+  width: 220px;
+  margin: 0 auto 12px;
   border-radius: 20px;
 }
 
 .logo-caption {
   font-family: 'Fredoka', sans-serif;
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 1.1rem;
   color: var(--ink-dark);
 }
 
 .logo-author {
-  font-size: 0.88rem;
-  color: var(--amber-deep);
-  font-weight: 800;
+  font-family: 'Caveat', cursive;
+  font-size: 1.45rem;
+  color: var(--orange-brand);
+  margin-top: 2px;
+}
+
+.hero-mini-polaroid {
+  position: absolute;
+  width: 132px;
+  background: #ffffff;
+  padding: 7px 7px 22px;
+  border: 2px solid var(--ink-dark);
+  box-shadow: 4px 4px 0 rgba(24, 24, 27, 0.25);
+  z-index: 3;
+  transition: var(--transition);
+}
+
+.hero-mini-polaroid img {
+  width: 100%;
+  height: 92px;
+  object-fit: cover;
+  border: 1px solid #e4e4e7;
+}
+
+.hero-mini-polaroid span {
+  display: block;
+  font-family: 'Caveat', cursive;
+  font-size: 0.95rem;
+  text-align: center;
   margin-top: 4px;
+  color: var(--ink-dark);
+}
+
+.polaroid-top-left {
+  top: -8px;
+  left: -10px;
+  transform: rotate(-9deg);
+}
+
+.polaroid-bottom-right {
+  bottom: -14px;
+  right: -8px;
+  transform: rotate(8deg);
+}
+
+.hero-mini-polaroid:hover {
+  transform: scale(1.08) rotate(0deg);
+  z-index: 5;
 }
 
 /* ==========================================================================
    SECTIONS GENERAL
-   ========================================================================== */
+   ====================================================================== */
 .section {
-  padding: 72px 0;
+  padding: 74px 0;
 }
 
 .section-warm {
   background: #fff3c4;
-  border-top: 2px solid var(--border-warm);
-  border-bottom: 2px solid var(--border-warm);
+  border-top: 2.5px solid var(--ink-dark);
+  border-bottom: 2.5px solid var(--ink-dark);
 }
 
 .section-header {
@@ -407,41 +468,37 @@ img {
 
 .section-eyebrow {
   display: inline-block;
-  font-weight: 800;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 1.2px;
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  font-size: 1.45rem;
   color: var(--orange-brand);
-  background: var(--orange-soft);
-  padding: 5px 14px;
-  border-radius: var(--radius-pill);
-  margin-bottom: 10px;
+  margin-bottom: 4px;
 }
 
 .section-title {
-  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-size: clamp(1.9rem, 3.3vw, 2.55rem);
   color: var(--ink-dark);
   margin-bottom: 10px;
 }
 
 .section-desc {
   color: var(--ink-muted);
-  font-size: 1.03rem;
+  font-size: 1.04rem;
 }
 
 /* ==========================================================================
-   CARDS & GRIDS
-   ========================================================================== */
+   PROGRAMAS (Con fotos reales y estilo artesanal)
+   ====================================================================== */
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 26px;
 }
 
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 26px;
 }
 
 .grid-4 {
@@ -450,38 +507,77 @@ img {
   gap: 20px;
 }
 
+.program-card {
+  background: var(--bg-paper);
+  border: 2.5px solid var(--ink-dark);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sticker);
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+
+.program-card:nth-child(1) { transform: rotate(-0.8deg); }
+.program-card:nth-child(2) { transform: rotate(0.6deg); }
+.program-card:nth-child(3) { transform: rotate(-0.5deg); }
+
+.program-card:hover {
+  transform: rotate(0deg) translateY(-6px);
+}
+
+.program-photo {
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 2.5px solid var(--ink-dark);
+  background: var(--bg-warm);
+}
+
+.program-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.program-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--yellow-primary);
+  color: var(--ink-dark);
+  border: 2px solid var(--ink-dark);
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.program-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
 .card {
   background: var(--bg-card);
-  border: 2px solid var(--border-warm);
+  border: 2.5px solid var(--ink-dark);
   border-radius: var(--radius-lg);
-  padding: 28px;
-  box-shadow: var(--shadow-sm);
+  padding: 26px;
+  box-shadow: 5px 5px 0 var(--yellow-primary);
   transition: var(--transition);
   display: flex;
   flex-direction: column;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--yellow-primary);
-}
-
-.card-icon {
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.8rem;
-  margin-bottom: 16px;
-  background: var(--bg-warm);
-  border: 2px solid var(--yellow-primary);
+  transform: translateY(-4px);
+  box-shadow: 7px 7px 0 var(--orange-brand);
 }
 
 .card-title {
-  font-size: 1.3rem;
+  font-size: 1.32rem;
   margin-bottom: 10px;
   color: var(--ink-dark);
 }
@@ -489,7 +585,7 @@ img {
 .card-text {
   color: var(--ink-muted);
   font-size: 0.96rem;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   flex-grow: 1;
 }
 
@@ -510,33 +606,147 @@ img {
 }
 
 /* ==========================================================================
+   MINI-JUEGO INTERACTIVO ("What sound does the animal make?")
+   ====================================================================== */
+.sound-game-box {
+  background: #ffffff;
+  border: 2.5px solid var(--ink-dark);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 8px 8px 0 var(--sky-accent);
+}
+
+.sound-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.animal-tile {
+  background: var(--bg-cream);
+  border: 2.5px solid var(--ink-dark);
+  border-radius: 20px;
+  padding: 20px 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 3px 3px 0 var(--ink-dark);
+  user-select: none;
+}
+
+.animal-tile:hover {
+  transform: translateY(-4px) rotate(-1.5deg);
+  background: var(--yellow-light);
+}
+
+.animal-tile.active-sound {
+  background: var(--green-soft);
+  transform: scale(1.04);
+}
+
+.animal-emoji {
+  font-size: 2.8rem;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.animal-word {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.15rem;
+  color: var(--ink-dark);
+}
+
+.animal-sound {
+  font-family: 'Caveat', cursive;
+  font-size: 1.4rem;
+  color: var(--orange-brand);
+  min-height: 28px;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   GALERÍA POLAROID ("Momentos reales en Hello Academy")
+   ====================================================================== */
+.polaroid-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.polaroid-card {
+  background: #ffffff;
+  border: 2px solid var(--ink-dark);
+  padding: 14px 14px 20px;
+  box-shadow: 6px 8px 18px rgba(24, 24, 27, 0.14);
+  position: relative;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.polaroid-card::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 72px;
+  height: 22px;
+  background: rgba(251, 191, 36, 0.72);
+  border: 1px dashed rgba(24, 24, 27, 0.25);
+}
+
+.polaroid-card:nth-child(odd) { transform: rotate(-1.8deg); }
+.polaroid-card:nth-child(even) { transform: rotate(1.6deg); }
+
+.polaroid-card:hover {
+  transform: rotate(0deg) scale(1.03);
+  z-index: 4;
+}
+
+.polaroid-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 1.5px solid #e4e4e7;
+}
+
+.polaroid-caption {
+  font-family: 'Caveat', cursive;
+  font-size: 1.38rem;
+  text-align: center;
+  color: var(--ink-dark);
+  margin-top: 10px;
+}
+
+/* ==========================================================================
    PEDAGOGÍA INNOVADORA
-   ========================================================================== */
+   ====================================================================== */
 .pillar-card {
   background: #ffffff;
   border-radius: var(--radius-md);
   padding: 22px;
-  border: 2px solid var(--border-warm);
-  box-shadow: var(--shadow-sm);
+  border: 2.5px solid var(--ink-dark);
+  box-shadow: 4px 4px 0 var(--yellow-primary);
 }
 
 .pillar-card h3 {
-  font-size: 1.12rem;
+  font-size: 1.15rem;
   margin-bottom: 8px;
-  color: var(--amber-deep);
+  color: var(--orange-brand);
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
 .pillar-card p {
-  font-size: 0.92rem;
+  font-size: 0.93rem;
   color: var(--ink-muted);
 }
 
 /* ==========================================================================
    LINKTREE RECURSOS Y TIENDA
-   ========================================================================== */
+   ====================================================================== */
 .resource-badge {
   display: inline-block;
   font-size: 0.76rem;
@@ -545,26 +755,16 @@ img {
   border-radius: var(--radius-pill);
   margin-bottom: 10px;
   width: fit-content;
+  border: 1.5px solid var(--ink-dark);
 }
 
-.badge-free {
-  background: var(--green-soft);
-  color: var(--green-seed);
-}
-
-.badge-shop {
-  background: var(--orange-soft);
-  color: var(--orange-brand);
-}
-
-.badge-interactive {
-  background: var(--sky-soft);
-  color: #0369a1;
-}
+.badge-free { background: var(--green-soft); color: var(--green-seed); }
+.badge-shop { background: var(--orange-soft); color: var(--orange-brand); }
+.badge-interactive { background: var(--sky-soft); color: #0369a1; }
 
 .price-tag {
   font-family: 'Fredoka', sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   font-weight: 700;
   color: var(--orange-brand);
   margin-bottom: 14px;
@@ -580,7 +780,7 @@ img {
 
 /* ==========================================================================
    BLOG SECTION (helloenglishs.blogspot.com - 28 artículos)
-   ========================================================================== */
+   ====================================================================== */
 .blog-controls {
   display: flex;
   flex-wrap: wrap;
@@ -591,7 +791,7 @@ img {
 
 .filter-btn {
   background: #ffffff;
-  border: 2px solid var(--border-warm);
+  border: 2px solid var(--ink-dark);
   color: var(--ink-dark);
   font-family: 'Nunito', sans-serif;
   font-weight: 800;
@@ -606,7 +806,6 @@ img {
 .filter-btn.active {
   background: var(--ink-dark);
   color: var(--yellow-primary);
-  border-color: var(--ink-dark);
 }
 
 .blog-grid {
@@ -617,29 +816,28 @@ img {
 
 .blog-card {
   background: #ffffff;
-  border: 2px solid var(--border-warm);
+  border: 2.5px solid var(--ink-dark);
   border-radius: var(--radius-md);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: var(--shadow-sm);
+  box-shadow: 4px 4px 0 var(--yellow-primary);
   transition: var(--transition);
 }
 
 .blog-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-  border-color: var(--orange-brand);
+  box-shadow: 6px 6px 0 var(--orange-brand);
 }
 
 .blog-thumb {
-  height: 170px;
+  height: 175px;
   background: linear-gradient(135deg, var(--bg-warm), #fed7aa);
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  position: relative;
+  border-bottom: 2px solid var(--ink-dark);
 }
 
 .blog-thumb img {
@@ -701,8 +899,8 @@ img {
 }
 
 /* ==========================================================================
-   WHATSAPP BUILDER & GOOGLE MAPS SECTION
-   ========================================================================== */
+   WHATSAPP CHAT CARD + GOOGLE MAPS
+   ====================================================================== */
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -711,60 +909,101 @@ img {
 }
 
 .wa-builder-card {
-  background: #ffffff;
-  border: 2.5px solid var(--whatsapp-dark);
+  background: #efeae2;
+  border: 2.5px solid var(--ink-dark);
   border-radius: var(--radius-lg);
-  padding: 30px;
-  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sticker);
+  display: flex;
+  flex-direction: column;
 }
 
-.form-group {
-  margin-bottom: 16px;
+.wa-chat-header {
+  background: #075e54;
+  color: #ffffff;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wa-chat-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: var(--bg-warm);
+}
+
+.wa-chat-status {
+  font-size: 0.8rem;
+  color: #bbf7d0;
+}
+
+.wa-chat-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-grow: 1;
 }
 
 .form-group label {
   display: block;
   font-weight: 800;
-  font-size: 0.9rem;
-  margin-bottom: 6px;
+  font-size: 0.86rem;
+  margin-bottom: 5px;
   color: var(--ink-dark);
 }
 
 .form-control {
   width: 100%;
-  padding: 11px 14px;
+  padding: 10px 14px;
   border-radius: 12px;
-  border: 2px solid var(--border-warm);
+  border: 2px solid #d4d4d8;
   font-family: 'Nunito', sans-serif;
-  font-size: 0.96rem;
-  background: #fffdf5;
+  font-size: 0.95rem;
+  background: #ffffff;
   color: var(--ink-dark);
-  transition: var(--transition);
 }
 
 .form-control:focus {
   outline: none;
-  border-color: var(--orange-brand);
-  background: #ffffff;
+  border-color: var(--whatsapp-dark);
+}
+
+.wa-bubble-wrap {
+  display: flex;
+  justify-content: flex-end;
 }
 
 .wa-preview {
-  background: #e7ffdb;
-  border: 1.5px solid #bbf7d0;
-  border-radius: 14px;
-  padding: 14px;
+  background: #d9fdd3;
+  border-radius: 14px 14px 2px 14px;
+  padding: 12px 16px;
   font-size: 0.9rem;
-  color: #14532d;
-  margin-bottom: 18px;
+  color: #111b21;
   white-space: pre-line;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  max-width: 92%;
+  position: relative;
+}
+
+.wa-bubble-meta {
+  display: block;
+  text-align: right;
+  font-size: 0.72rem;
+  color: #53bdeb;
+  margin-top: 4px;
+  font-weight: 800;
 }
 
 .map-card {
   background: #ffffff;
   border: 2.5px solid var(--ink-dark);
   border-radius: var(--radius-lg);
-  padding: 28px;
-  box-shadow: var(--shadow-md);
+  padding: 26px;
+  box-shadow: var(--shadow-sticker);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -772,15 +1011,71 @@ img {
 
 .map-frame {
   width: 100%;
-  height: 280px;
-  border: 2px solid var(--border-warm);
+  height: 290px;
+  border: 2px solid var(--ink-dark);
   border-radius: 16px;
-  margin: 16px 0;
+  margin: 14px 0;
+}
+
+/* ==========================================================================
+   LIGHTBOX MODAL
+   ====================================================================== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(24, 24, 27, 0.88);
+  z-index: 2000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-inner {
+  background: #ffffff;
+  border: 3px solid var(--ink-dark);
+  padding: 16px 16px 24px;
+  max-width: 680px;
+  width: 100%;
+  border-radius: 16px;
+  position: relative;
+  text-align: center;
+}
+
+.lightbox-inner img {
+  max-height: 70vh;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.lightbox-caption {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  margin-top: 10px;
+  color: var(--ink-dark);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--yellow-primary);
+  border: 2.5px solid var(--ink-dark);
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
 }
 
 /* ==========================================================================
    FLOATING WHATSAPP & FOOTER
-   ========================================================================== */
+   ====================================================================== */
 .floating-wa {
   position: fixed;
   right: 22px;
@@ -788,7 +1083,7 @@ img {
   z-index: 999;
   background: var(--whatsapp);
   color: #ffffff;
-  border: 2px solid #ffffff;
+  border: 2.5px solid var(--ink-dark);
   border-radius: var(--radius-pill);
   padding: 12px 20px;
   font-family: 'Fredoka', sans-serif;
@@ -797,29 +1092,29 @@ img {
   display: flex;
   align-items: center;
   gap: 8px;
-  box-shadow: 0 10px 26px rgba(18, 140, 126, 0.4);
+  box-shadow: 4px 4px 0 var(--ink-dark);
   cursor: pointer;
   transition: var(--transition);
 }
 
 .floating-wa:hover {
-  background: var(--whatsapp-dark);
-  transform: scale(1.06);
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink-dark);
 }
 
 .main-footer {
   background: var(--ink-dark);
   color: #fef3c7;
-  padding: 40px 0 28px;
+  padding: 44px 0 30px;
   text-align: center;
 }
 
 .footer-logo {
-  width: 60px;
-  height: 60px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   margin: 0 auto 12px;
-  border: 2px solid var(--yellow-primary);
+  border: 2.5px solid var(--yellow-primary);
 }
 
 .footer-links {
@@ -827,7 +1122,7 @@ img {
   flex-wrap: wrap;
   justify-content: center;
   gap: 18px;
-  margin: 16px 0;
+  margin: 18px 0;
   font-size: 0.92rem;
 }
 
@@ -836,13 +1131,13 @@ img {
 }
 
 .footer-copy {
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   color: #a1a1aa;
 }
 
 /* ==========================================================================
    RESPONSIVE DESIGN
-   ========================================================================== */
+   ====================================================================== */
 @media (max-width: 980px) {
   .hero-grid,
   .contact-grid {
@@ -850,11 +1145,13 @@ img {
   }
 
   .grid-3,
-  .blog-grid {
+  .blog-grid,
+  .polaroid-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .grid-4 {
+  .grid-4,
+  .sound-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -877,11 +1174,10 @@ img {
     left: 0;
     right: 0;
     background: var(--bg-cream);
-    border-bottom: 3px solid var(--yellow-primary);
+    border-bottom: 3px solid var(--ink-dark);
     flex-direction: column;
     padding: 20px;
     gap: 14px;
-    box-shadow: var(--shadow-lg);
   }
 
   .nav-links.open {
@@ -895,12 +1191,18 @@ img {
   .grid-3,
   .grid-2,
   .grid-4,
-  .blog-grid {
+  .blog-grid,
+  .polaroid-grid {
     grid-template-columns: 1fr;
   }
 
-  .hero-section {
-    padding: 40px 0 52px;
+  .hero-mini-polaroid {
+    display: none;
+  }
+
+  .program-card:nth-child(n),
+  .polaroid-card:nth-child(n) {
+    transform: none;
   }
 
   .floating-wa span.wa-label {
