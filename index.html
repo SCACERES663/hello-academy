@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Academy - Inglés | Niños, Adolescentes y Adultos | La Falda, Córdoba</title>
+  <meta name="description" content="Hello Academy - Inglés en La Falda, Córdoba (al lado de la Técnica). Pedagogía innovadora para niños, adolescentes y adultos. Creada por Luciana Minero (Seño Hello).">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER / NAVEGACIÓN (Logo a un costado)
+       ====================================================================== -->
+  <header class="main-header">
+    <div class="container navbar">
+      <a href="#inicio" class="brand">
+        <img src="images/logo-hello-academy.png" alt="Logo Hello Academy" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Hello Academy</span>
+          <span class="brand-sub">Inglés · La Falda, Córdoba</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#programas" class="nav-link">Programas</a></li>
+          <li><a href="#pedagogia" class="nav-link">Pedagogía</a></li>
+          <li><a href="#recursos" class="nav-link">Recursos &amp; Tienda</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contacto" class="nav-link">Ubicación y WhatsApp</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Instituto+Tecnico+La+Falda+Capital+Federal+70+La+Falda+Cordoba"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline btn-sm btn-desktop"
+        >
+          📍 Cómo llegar
+        </a>
+        <button
+          type="button"
+          class="btn btn-whatsapp btn-sm btn-desktop"
+          data-wa-msg="¡Hola Seño Hello! 🌟 Me contacto desde la web de Hello Academy en La Falda. Quisiera información sobre las clases de inglés."
+        >
+          💬 WhatsApp
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       HERO SECTION (Con el logo a un costado)
+       ====================================================================== -->
+  <section id="inicio" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          🌟 Hello Academy - Inglés · Por Luciana Minero (Seño Hello)
+        </div>
+
+        <h1 class="hero-title">
+          Aprender inglés de forma <span>natural, creativa y viva</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Acompañamos a <strong>niños, adolescentes y adultos</strong> en La Falda, Córdoba, con una
+          <strong>pedagogía innovadora</strong> basada en el juego, el arte, la naturaleza y el Método Semilla.
+        </p>
+
+        <div class="hero-pills">
+          <span class="pill">🧒👱 Niños | Adolescentes | Adultos</span>
+          <span class="pill">🌱 Pedagogía innovadora</span>
+          <span class="pill">📍 La Falda, Córdoba (al lado de la Técnica)</span>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#whatsapp-personalizado" class="btn btn-whatsapp">
+            📱 Armar mensaje por WhatsApp
+          </a>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Instituto+Tecnico+La+Falda+Capital+Federal+70+La+Falda+Cordoba"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            📍 Ver en Google Maps
+          </a>
+          <a href="#recursos" class="btn btn-outline">
+            🎁 Recursos Gratis
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-logo-side">
+        <div class="logo-showcase">
+          <img src="images/logo-hello-academy.png" alt="Logo oficial de Hello Academy">
+          <div class="logo-caption">🌟 Hello Academy - Inglés</div>
+          <div class="logo-author">🎨📚🧩 Luciana Minero · Seño Hello</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PROGRAMAS: NIÑOS | ADOLESCENTES | ADULTOS
+       ====================================================================== -->
+  <section id="programas" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Propuestas Educativas</span>
+        <h2 class="section-title">🧒👱 Clases para cada etapa</h2>
+        <p class="section-desc">
+          Espacios cálidos, grupos reducidos y propuestas diseñadas según la edad e intereses de cada estudiante.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Niños -->
+        <article class="card">
+          <div class="card-icon">🧒</div>
+          <h3 class="card-title">Niños</h3>
+          <p class="card-text">
+            Aprendizaje inmersivo a través del juego, los cuentos, la música, el arte y la exploración de la naturaleza.
+          </p>
+          <ul class="card-list">
+            <li>🌱 <strong>Método Semilla:</strong> paso a paso, día a día.</li>
+            <li>🔤 <strong>Phonics &amp; Vocabulario:</strong> lectura temprana y sonidos.</li>
+            <li>🎨 <strong>Juego y Arte:</strong> LEGO, materiales abiertos y reciclados.</li>
+          </ul>
+          <button
+            type="button"
+            class="btn btn-whatsapp btn-sm"
+            data-wa-msg="¡Hola Seño Hello! 🌟 Quisiera consultar por clases de inglés para NIÑOS en Hello Academy (La Falda)."
+          >
+            📱 Consultar por Niños
+          </button>
+        </article>
+
+        <!-- Adolescentes -->
+        <article class="card">
+          <div class="card-icon">🎧</div>
+          <h3 class="card-title">Adolescentes</h3>
+          <p class="card-text">
+            Comunicación real, confianza al hablar y proyectos significativos conectados con su mundo, intereses y escuela.
+          </p>
+          <ul class="card-list">
+            <li>💬 <strong>Conversación activa:</strong> fluidez sin miedo a equivocarse.</li>
+            <li>📘 <strong>Gramática clara:</strong> tiempos verbales y comprensión real.</li>
+            <li>🚀 <strong>Apoyo y preparación:</strong> acompañamiento escolar y exámenes.</li>
+          </ul>
+          <button
+            type="button"
+            class="btn btn-whatsapp btn-sm"
+            data-wa-msg="¡Hola Seño Hello! 🌟 Quisiera consultar por clases de inglés para ADOLESCENTES en Hello Academy (La Falda)."
+          >
+            📱 Consultar por Adolescentes
+          </button>
+        </article>
+
+        <!-- Adultos -->
+        <article class="card">
+          <div class="card-icon">👱</div>
+          <h3 class="card-title">Adultos</h3>
+          <p class="card-text">
+            Nunca es tarde para aprender inglés. Clases amigables, prácticas y enfocadas en tus objetivos personales o laborales.
+          </p>
+          <ul class="card-list">
+            <li>☕ <strong>Ambiente relajado:</strong> sin presiones, a tu propio ritmo.</li>
+            <li>🌍 <strong>Inglés cotidiano y viajes:</strong> situaciones reales desde el día 1.</li>
+            <li>🎯 <strong>Metas claras:</strong> conversación, trabajo o fluidez general.</li>
+          </ul>
+          <button
+            type="button"
+            class="btn btn-whatsapp btn-sm"
+            data-wa-msg="¡Hola Seño Hello! 🌟 Quisiera consultar por clases de inglés para ADULTOS en Hello Academy (La Falda)."
+          >
+            📱 Consultar por Adultos
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PEDAGOGÍA INNOVADORA (Del blog de Hello Academy)
+       ====================================================================== -->
+  <section id="pedagogia" class="section section-warm">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">🌱 Pedagogía Innovadora</span>
+        <h2 class="section-title">Nuestra mirada: El Método Semilla</h2>
+        <p class="section-desc">
+          En Hello Academy creemos que aprender un idioma es como cultivar un jardín: con curiosidad, juego, emoción y conexión real.
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <div class="pillar-card">
+          <h3>🌱 Método Semilla</h3>
+          <p>
+            "Step by Step, Day by Day": respetamos los tiempos de cada alumno sembrando vocabulario y confianza en cada encuentro.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>🎨 Enfoque Reggio Emilia</h3>
+          <p>
+            Los cien lenguajes del aprendizaje: arte, materiales abiertos, elementos reciclados y expresión creativa en inglés.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>🌳 Naturaleza &amp; Forest School</h3>
+          <p>
+            El entorno vivo como aula: conectamos las palabras con el jardín, los animales, las estaciones y la experiencia sensorial.
+          </p>
+        </div>
+        <div class="pillar-card">
+          <h3>🧩 Aprender Jugando</h3>
+          <p>
+            Inspirados en Jayne Moon y las hermanas Cossettini: el juego, el movimiento y los cuentos despiertan el lenguaje natural.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       LINKTREE: RECURSOS GRATIS, TIENDA Y REDES (linktr.ee/myhelloacademy)
+       ====================================================================== -->
+  <section id="recursos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">🔗 Linktree &amp; Tienda Oficial</span>
+        <h2 class="section-title">Recursos Gratuitos, Materiales y Redes</h2>
+        <p class="section-desc">
+          Todo el universo de <strong>@myhelloacademy</strong> (Luciana Minero · Seño Hello): descargas libres, materiales didácticos y redes sociales.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Descarga Gratis 1 -->
+        <article class="card">
+          <span class="resource-badge badge-free">🎁 DESCARGA GRATIS</span>
+          <h3 class="card-title">📅 October Calendar</h3>
+          <p class="card-text">
+            Calendario de actividades gratis con propuestas simples y divertidas para que los niños (4 a 9 años) aprendan inglés explorando, jugando y creando. Cada día incluye una idea en inglés y español con vocabulario clave.
+          </p>
+          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            Descargar en Linktree ↗
+          </a>
+        </article>
+
+        <!-- Descarga Gratis 2 -->
+        <article class="card">
+          <span class="resource-badge badge-free">🎁 PDF GRATIS</span>
+          <h3 class="card-title">🌱 Mini proyecto: Jardín de palabras</h3>
+          <p class="card-text">
+            Un divertido proyecto creativo en PDF para que los niños exploren el lenguaje, creen su propio "jardín" de palabras y desarrollen vocabulario mientras juegan y dibujan.
+          </p>
+          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            Descargar PDF en Linktree ↗
+          </a>
+        </article>
+
+        <!-- Recurso Interactivo Canva -->
+        <article class="card">
+          <span class="resource-badge badge-interactive">🐾 CANVA + EBOOK GRATIS</span>
+          <h3 class="card-title">What sound does the animal make?</h3>
+          <p class="card-text">
+            Presentación visual y eBook colorido para que los pequeños estudiantes descubran los sonidos de los animales en inglés jugando y repitiendo palabras clave.
+          </p>
+          <a
+            href="https://www.canva.com/design/DAGS6uNP52A/cgdfVIUhDCOeHGguDJlhjQ/view?utm_content=DAGS6uNP52A&utm_campaign=designshare&utm_medium=link&utm_source=editor"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sky btn-sm"
+          >
+            Abrir en Canva ↗
+          </a>
+        </article>
+
+        <!-- Producto Tienda 1 -->
+        <article class="card">
+          <span class="resource-badge badge-shop">🛍️ TIENDA LINKTREE</span>
+          <h3 class="card-title">🌻 ¡Crea tu propio jardín de palabras en inglés!</h3>
+          <p class="card-text">
+            Material didáctico completo para acompañar el desarrollo de vocabulario temprano de manera creativa, visual y lúdica.
+          </p>
+          <div class="price-tag">ARS $5.000</div>
+          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            Ver en Tienda Linktree ↗
+          </a>
+        </article>
+
+        <!-- Producto Tienda 2 -->
+        <article class="card">
+          <span class="resource-badge badge-shop">🛍️ TIENDA LINKTREE</span>
+          <h3 class="card-title">🐛 The Very Caterpillar Flashcards</h3>
+          <p class="card-text">
+            Set de flashcards ilustradas de Hello Academy ideales para trabajar vocabulario, cuentos, secuenciación y juegos en clase o en casa.
+          </p>
+          <div class="price-tag">ARS $5.000</div>
+          <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            Ver en Tienda Linktree ↗
+          </a>
+        </article>
+
+        <!-- Tiendup + Guía de Tiempos Verbales -->
+        <article class="card">
+          <span class="resource-badge badge-interactive">🌐 TIENDA ONLINE &amp; GUÍAS</span>
+          <h3 class="card-title">🛒 Tiendup Hello Academy</h3>
+          <p class="card-text">
+            Accedé a nuestra tienda online en Tiendup y también a nuestra guía visual gratuita <em>"Domina el Tiempo: Guía fácil de los tiempos verbales en inglés"</em>.
+          </p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a href="https://hello-academy.tiendup.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Ir a Tiendup ↗
+            </a>
+            <a
+              href="https://www.canva.com/design/DAGVsmRfvcA/U8sv__Vww4vP-2kwuKSWnw/view?utm_content=DAGVsmRfvcA&utm_campaign=designshare&utm_medium=link&utm_source=editor"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm"
+            >
+              Guía Verbales ↗
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="social-strip">
+        <a href="https://www.instagram.com/academy_hello" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          📸 Instagram @academy_hello
+        </a>
+        <a href="https://ar.pinterest.com/myhelloacademy/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          📌 Pinterest @myhelloacademy
+        </a>
+        <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          🔗 Linktree @myhelloacademy
+        </a>
+        <a href="https://helloenglishs.blogspot.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          📝 Blog Oficial
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BLOG COMPLETO (helloenglishs.blogspot.com - 28 artículos)
+       ====================================================================== -->
+  <section id="blog" class="section section-warm">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">📝 Blog de Hello Academy</span>
+        <h2 class="section-title">Artículos, Ideas y Pedagogía</h2>
+        <p class="section-desc">
+          Todas las publicaciones de <strong>helloenglishs.blogspot.com</strong> reunidas en un solo lugar. Filtrá por temática o leé los 28 artículos completos.
+        </p>
+      </div>
+
+      <div class="blog-controls" role="tablist" aria-label="Filtrar artículos del blog">
+        <button type="button" class="filter-btn active" data-filter="all">Todos (28)</button>
+        <button type="button" class="filter-btn" data-filter="pedagogia">🌱 Pedagogía &amp; Método</button>
+        <button type="button" class="filter-btn" data-filter="juego">🎨 Juego &amp; Arte</button>
+        <button type="button" class="filter-btn" data-filter="vocabulario">📚 Phonics &amp; Vocabulario</button>
+        <button type="button" class="filter-btn" data-filter="adultos">👱 Adultos</button>
+        <button type="button" class="filter-btn" data-filter="recursos">🎁 Recursos Gratis</button>
+      </div>
+
+      <div class="blog-grid" id="blogGrid"></div>
+
+      <div class="blog-more-wrap">
+        <button type="button" id="toggleAllPosts" class="btn btn-primary">
+          Ver los 28 artículos del blog
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       CONTACTO WHATSAPP PERSONALIZADO + UBICACIÓN GOOGLE MAPS
+       ====================================================================== -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">📱 Contacto y Ubicación</span>
+        <h2 class="section-title">Escribinos por WhatsApp o vení a conocernos</h2>
+        <p class="section-desc">
+          Armá tu mensaje personalizado y hablá directo con la academia al <strong>+54 351 511-4131</strong>, o encontranos en La Falda al lado de la Técnica.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Constructor de mensaje personalizado de WhatsApp -->
+        <div class="wa-builder-card" id="whatsapp-personalizado">
+          <h3 class="card-title">📱 Mensaje Personalizado a WhatsApp</h3>
+          <p class="card-text" style="margin-bottom:16px;">
+            Completá tus datos para armar el mensaje automáticamente y enviarlo con un clic al <strong>+54 351 511-4131</strong>.
+          </p>
+
+          <div class="form-group">
+            <label for="waName">Tu nombre</label>
+            <input type="text" id="waName" class="form-control" placeholder="Ej: María / Sofía / Juan">
+          </div>
+
+          <div class="form-group">
+            <label for="waLevel">Nivel / Edad</label>
+            <select id="waLevel" class="form-control">
+              <option value="Niños (inicial / primaria)">🧒 Niños</option>
+              <option value="Adolescentes">🎧 Adolescentes</option>
+              <option value="Adultos">👱 Adultos</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="waTopic">¿Qué te gustaría consultar?</label>
+            <select id="waTopic" class="form-control">
+              <option value="Horarios e inscripción">Horarios e inscripción</option>
+              <option value="Coordinar una entrevista / encuentro de prueba">Coordinar una entrevista / encuentro de prueba</option>
+              <option value="Consultar por materiales y flashcards">Consultar por materiales y flashcards</option>
+              <option value="Información general de aranceles">Información general de aranceles</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="waNote">Comentario opcional (edad, nivel previo, disponibilidad)</label>
+            <input type="text" id="waNote" class="form-control" placeholder="Ej: Mi hijo tiene 7 años, turno tarde">
+          </div>
+
+          <label style="display:block; font-weight:800; font-size:0.86rem; margin-bottom:6px;">Vista previa de tu mensaje:</label>
+          <div class="wa-preview" id="waPreview"></div>
+
+          <button type="button" id="waSendBtn" class="btn btn-whatsapp" style="width:100%;">
+            💬 Enviar mensaje por WhatsApp (+54 351 511-4131)
+          </button>
+        </div>
+
+        <!-- Mapa Google Maps -->
+        <div class="map-card">
+          <div>
+            <h3 class="card-title">📍 La Falda, Córdoba</h3>
+            <p class="card-text" style="margin-bottom:8px;">
+              Nos ubicamos <strong>al lado de la Técnica</strong> (Instituto Técnico La Falda — Capital Federal 70, X5172 La Falda, Córdoba).
+            </p>
+            <iframe
+              class="map-frame"
+              title="Ubicación de Hello Academy junto al Instituto Técnico La Falda"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Instituto%20Tecnico%20La%20Falda%20Capital%20Federal%2070%20La%20Falda%20Cordoba&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Instituto+Tecnico+La+Falda+Capital+Federal+70+La+Falda+Cordoba"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              style="width:100%;"
+            >
+              🗺️ Abrir ubicación en Google Maps
+            </a>
+            <button
+              type="button"
+              class="btn btn-outline"
+              style="width:100%;"
+              data-wa-msg="¡Hola Seño Hello! 🌟 Estoy por la zona de la Técnica en La Falda y quería consultar la dirección exacta y horarios de atención."
+            >
+              💬 Pedir indicaciones por WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="main-footer">
+    <div class="container">
+      <img src="images/logo-hello-academy.png" alt="Hello Academy Logo" class="footer-logo">
+      <h3>🌟 Hello Academy - Inglés</h3>
+      <p style="font-size:0.94rem; margin-top:4px;">
+        🧒👱 Niños | Adolescentes | Adultos · 🌱 Pedagogía innovadora · 📍 La Falda, Córdoba (al lado de la Técnica)
+      </p>
+
+      <div class="footer-links">
+        <a href="https://helloenglishs.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog Oficial</a>
+        <a href="https://linktr.ee/myhelloacademy" target="_blank" rel="noopener noreferrer">Linktree</a>
+        <a href="https://www.instagram.com/academy_hello" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://ar.pinterest.com/myhelloacademy/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+        <a href="https://hello-academy.tiendup.com/" target="_blank" rel="noopener noreferrer">Tienda Tiendup</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Instituto+Tecnico+La+Falda+Capital+Federal+70+La+Falda+Cordoba" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+
+      <p class="footer-copy">
+        📱 WhatsApp: +54 351 511-4131 · Creada por Luciana Minero (Seño Hello)
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <button
+    type="button"
+    class="floating-wa"
+    aria-label="Contactar por WhatsApp"
+    data-wa-msg="¡Hola Seño Hello! 🌟 Visité la web de Hello Academy y me gustaría hacer una consulta."
+  >
+    <span>💬</span>
+    <span class="wa-label">WhatsApp</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
