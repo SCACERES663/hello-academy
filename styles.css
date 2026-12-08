@@ -49,9 +49,15 @@ html {
 
 body {
   font-family: 'Nunito', system-ui, -apple-system, sans-serif;
-  background-color: var(--bg-cream);
-  background-image: radial-gradient(rgba(217, 119, 6, 0.08) 1.2px, transparent 1.2px);
-  background-size: 24px 24px;
+  background-color: #fef08a;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(250, 204, 21, 0.55) 0%, transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(56, 189, 248, 0.28) 0%, transparent 38%),
+    radial-gradient(circle at 18% 68%, rgba(251, 146, 60, 0.28) 0%, transparent 40%),
+    radial-gradient(circle at 84% 76%, rgba(74, 222, 128, 0.25) 0%, transparent 38%),
+    radial-gradient(rgba(217, 119, 6, 0.1) 1.2px, transparent 1.2px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+  background-attachment: fixed, fixed, fixed, fixed, scroll;
   color: var(--ink-dark);
   line-height: 1.6;
   overflow-x: hidden;
@@ -278,7 +284,7 @@ img {
    HERO SECTION (Orgánico, con logo a un costado y fotos reales)
    ====================================================================== */
 .hero-section {
-  background: radial-gradient(circle at 82% 38%, #fef08a 0%, #fdeca6 42%, #fff9e6 100%);
+  background: linear-gradient(135deg, #fde047 0%, #fef08a 46%, #fed7aa 78%, #bae6fd 100%);
   padding: 58px 0 74px;
   border-bottom: 2.5px solid var(--ink-dark);
   position: relative;
@@ -475,9 +481,13 @@ img {
 }
 
 .section-warm {
-  background: #fff3c4;
+  background: linear-gradient(135deg, #fde047 0%, #fef08a 52%, #ffedd5 100%);
   border-top: 2.5px solid var(--ink-dark);
   border-bottom: 2.5px solid var(--ink-dark);
+}
+
+.section-pastel {
+  background: linear-gradient(135deg, #fef9c3 0%, #fef08a 38%, #dcfce7 72%, #ede9fe 100%);
 }
 
 .section-header {
@@ -632,7 +642,7 @@ img {
    MINI-JUEGO INTERACTIVO ("What sound does the animal make?")
    ====================================================================== */
 .section-sky {
-  background: linear-gradient(180deg, #e0f2fe 0%, #fff9e6 100%);
+  background: linear-gradient(135deg, #fef08a 0%, #bae6fd 48%, #fef08a 82%, #ffe4e6 100%);
   border-top: 2.5px solid var(--ink-dark);
   border-bottom: 2.5px solid var(--ink-dark);
 }
